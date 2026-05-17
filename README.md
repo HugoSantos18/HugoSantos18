@@ -1,8 +1,8 @@
 ## Olá! Eu sou o Hugo dos Santos
 
 - 🎓 Atualmente cursando Sistemas de Informação na PUC Minas
-- 💻 Desenvolvedor Backend .NET
-- 🌱 Estudando .NET/Angular
+- 💻 Desenvolvedor Full Stack .NET/Angular
+- 🌱 Estudando Angular e Arquitetura de Sistemas
 - 🎮 Apaixonado por games
 - 📫 Contate-me no email: hugossilva.dev@gmail.com
 
