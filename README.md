@@ -1,4 +1,4 @@
-## Olá! Eu sou o Hugo dos Santos
+## Hello! I'm Hugo dos Santos
 
 - 🎓 Cursing Sistemas de Informação on PUC Minas
 - 💻 Fullstack Developer
